@@ -33,3 +33,7 @@ A custom pcb pomodoro timer and live desk clock using a 30 pin esp32 devkit v1 a
 | Passive Buzzer | `BZ1` | `GPIO 33` (`J2` Pin 7) | Driven with `tone()` |
 | Power | `J2` Pin 15 / `J3` Pin 2 | `VIN (+5V)` | From ESP32 USB |
 | Ground | `J1` Pin 14 / `J2` Pin 14 | `GND` | Ground pour on both sides |
+
+## Firmware
+
+The Arduino code is in [firmware/pomodoro_clock/pomodoro_clock.ino](firmware/pomodoro_clock/pomodoro_clock.ino). This code has been fully made with the help of ai and not been tested on an esp right now.
